@@ -12,9 +12,8 @@ Ensure to have an ARM gnueabi gcc cross-compiler version lower than 4.8.0 or gre
 
 And finally:
 
-   export ARCH=arm
-
-   export CROSS_COMPILE=arm-linux-gnueabihf-
+    export ARCH=arm
+    export CROSS_COMPILE=arm-linux-gnueabihf-
 
 ## Configure and make for XIP
 
