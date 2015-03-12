@@ -3,8 +3,8 @@
 ## Fetch the code and create a working branch
 
     git clone https://github.com/baltoboard/linux-3.14.git
-    git checkout -b my_working_branch remotes/origin/linux-3.14_baltoboard
     cd linux-3.14
+    git checkout -b my_working_branch remotes/origin/linux-3.14_baltoboard
 
 ## Setup build environment
 
