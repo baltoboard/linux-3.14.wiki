@@ -10,18 +10,28 @@
 
 Ensure to have an ARM gnueabi gcc cross-compiler version lower than 4.8.0 or greater than 4.8.2 (ref: <https://git.kernel.org/cgit/linux/kernel/git/next/linux-next.git/commit/?id=7fc150543c73de71859631c8a6b17e3067fe7617>).
 
+You can get latest linaro gcc cross compiler at https://www.linaro.org/downloads/, in section "Linaro Toolchain for Cortex-A", line "linaro-toolchain-binaries (little-endian)", column "Linux".
+
 And finally:
 
     export ARCH=arm
     export CROSS_COMPILE=arm-linux-gnueabihf-
 
-## Configure and make for XIP
+## Configure and make for XIP with no external RAM
 
     make rza1_xip_defconfig
     make xipImage
     make r7s72100-balto.dtb
 
-## Configure and make standard 
+## Configure and make for XIP with external RAM
+
+    make rza1_xip_defconfig
+    make menuconfig
+    (change "Physical address of main memory" from 0x20000000 to 0x08000000 and exit)
+    make xipImage
+    make r7s72100-balto.dtb
+
+## Configure and make standard with external RAM
 
     make rza1_defconfig
     make uImage
