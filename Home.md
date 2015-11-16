@@ -1,5 +1,13 @@
 # Linux-3.14 build instructions
 
+## System requirements
+
+On Ubuntu / Debian machine ensure to install the following packages
+
+    sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
+    build-essential chrpath socat make xsltproc docbook-utils fop dblatex xmlto \
+    libsdl1.2-dev xterm
+
 ## Fetch the code and create a working branch
 
     git clone https://github.com/baltoboard/linux-3.14.git
